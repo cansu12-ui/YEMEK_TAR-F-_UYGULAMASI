@@ -1,0 +1,14 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    
+    // YOL TAKMA ADI (PATH ALIAS) AYARLARI
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"], 
+      // Veri dosyalarına @/data/tarifler şeklinde erişim sağlar
+      "@/data/*": ["./app/data/*"]
+    }
+  }
+}
